@@ -1,14 +1,52 @@
 # Rješavanje problema lavirinta: BFS, DFS i A*
 
-Python implementacija za akademski projekat. Izrađena uz pomoć ChatGPT-a; pregledati i razumjeti prije predaje.
+Istraživački rad iz predmeta Strukture podataka i algoritmi.
 
-## Pokretanje
-Python 3; instalirati `matplotlib` (`pip install matplotlib`), pa pokrenuti `python lavirint.py`.
-U Colabu: učitati lavirint.py, zatim pokrenuti `!python lavirint.py`.
+Univerzitet Donja Gorica – Fakultet primijenjene nauke  
+Student: Aleksandra Milović, 25/027  
+Godina: 2026.
+
+## Opis projekta
+
+Projekat obuhvata implementaciju i poređenje tri algoritma pretrage:
+
+- BFS (Breadth-First Search)
+- DFS (Depth-First Search)
+- A* algoritam
+
+Algoritmi su implementirani u programskom jeziku Python i testirani na pet lavirinata različitih dimenzija, uključujući lavirint bez rješenja.
+
+## Pokretanje programa
+
+Za izvršavanje programa korišćeni su Python 3.14 i Visual Studio Code.
+
+Instalacija potrebne biblioteke:
+
+```bash
+python -m pip install matplotlib
+```
+
+Pokretanje programa:
+
+```bash
+python lavirint.py
+```
 
 ## Metodologija
-0 = prohodno, 1 = zid; početak (0,0), cilj (n-1,n-1). Četiri pravca (desno, dolje, lijevo, gore), jedinična cijena. A* koristi Manhattan heuristiku i FIFO razrješavanje jednakih prioriteta. DFS obrnutim dodavanjem daje prednost navedenom redosljedu susjeda. Broj obrađenih čvorova uključuje početak i cilj ako je pronađen. Dužina putanje = broj prelaza, ne broj polja. Mjerenje vremena: medijana 101 poziva, bez crtanja ili generisanja lavirinta, uključuje rekonstrukciju putanje i evidenciju obrade. Testovi koriste fiksna sjemena 11,22,33,44,55. T1,T2,T4 imaju namjerno obezbijeđenu monotonu putanju; T3 ima dvije pregrade sa suprotnim prolazima; T5 ima neprohodnu pregradu. Nije reprezentativan slučajni uzorak svih lavirinata. Memorija nije mjerena. Vrijeme zavisi od računara.
 
-Rezultati priloženi iz jednog izvršavanja na Linuxu, Python 3.13.5, Matplotlib 3.10.8. Ponovno pokretanje prepisuje rezultate i vremena.
+Algoritmi se porede na osnovu četiri kriterijuma:
 
-GitHub: korisnik treba sam da objavi datoteke u svom repozitorijumu i navede stvarni link u radu.
+- Dužina pronađene putanje
+- Broj obrađenih čvorova
+- Vrijeme izvršavanja
+- Uspješnost pronalaženja rješenja
+
+Mjerenje vremena izvršavanja ponavlja se 101 put, a kao konačna vrijednost koristi se medijana.
+
+## Rezultati
+
+Program generiše CSV datoteku sa rezultatima testiranja i grafičke prikaze pretrage lavirinata.
+
+## Upotreba vještačke inteligencije
+
+AI alat ChatGPT korišćen je za pomoć pri implementaciji algoritama, organizaciji programskog koda i vizuelizaciji rezultata. Program je pokrenut i testiran u razvojnom okruženju Visual Studio Code.
