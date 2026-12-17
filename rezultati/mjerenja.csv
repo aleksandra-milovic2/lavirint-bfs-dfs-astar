@@ -1,0 +1,16 @@
+test,dimenzija,algoritam,koraci,obradjeni_cvorovi,medijana_ms,uspjeh
+T1,5,BFS,8,15,0.0337,True
+T1,5,DFS,8,9,0.0192,True
+T1,5,A*,8,14,0.0417,True
+T2,10,BFS,18,87,0.1886,True
+T2,10,DFS,18,21,0.0507,True
+T2,10,A*,18,74,0.1895,True
+T3,20,BFS,76,280,0.5255,True
+T3,20,DFS,78,88,0.1606,True
+T3,20,A*,76,233,0.6273,True
+T4,50,BFS,98,1830,2.3159,True
+T4,50,DFS,130,296,0.4679,True
+T4,50,A*,98,669,1.6893,True
+T5,10,BFS,,41,0.0489,False
+T5,10,DFS,,41,0.061,False
+T5,10,A*,,41,0.0868,False
